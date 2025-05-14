@@ -30,5 +30,5 @@ Contains all JavaScript and CSS used by the main web interface.
 - **`web/assets/file.js`**: JavaScript logic for the file preview, editing, and download (`web/file.html`).
 - **`web/assets/index.js`**: Main JavaScript for the file browser UI (`web/index.html`). Handles navigation, file operations (upload, download, move, copy, delete), context menus, and UI updates.
   - **`web/assets/main.css`**: Main stylesheet for the frontend UI.
-  - **`web/assets/main.js`**: Shared JavaScript utilities and logic, such as API helpers, file type detection, and download helpers.
+  - **`web/assets/main.js`**: Script that utilities and logic, such as API helpers, file type detection, and download helpers.
 
