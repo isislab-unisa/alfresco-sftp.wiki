@@ -3,11 +3,11 @@
 
 ## Prerequisites
 - Have the server running.
-- To request a terminal you can use any programming language that can send an HTTP request.
+- To request a file explorer you can use any programming language that can send an HTTP request.
   - For the examples, Python with [requests](https://pypi.org/project/requests/) will be used.
 
 
-## How to request a terminal
+## How to request a file explorer
 
 ### 1. Prepare the credentials for the SFTP connection
 
@@ -69,7 +69,7 @@ sequenceDiagram
     S-->>U: JSON {UUID}
 ```
 
-### 3. Make the request to obtain the terminal
+### 3. Make the request to obtain the file explorer
 First, create credentials as above and get the `connection_uuid`.
 
 Then, make a request to the `GET /?connection=<connection_uuid>` endpoint, by replacing `<connection_uuid>` with the UUID you received.
